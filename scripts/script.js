@@ -41,27 +41,28 @@ const images = [
 "/resources/img/Single%20cover%20-%20Earon%20Fox%20(2023).webp"
 ];
 
-if (images.length === 0) {
-console.log("No images found.");
-} else {
-setRandomImage(previewImg, previewTitle, previewDescription);
-setRandomImage(previewImg2, previewTitle2, previewDescription2);
+if (
+	previewImg &&
+	previewTitle &&
+	previewDescription &&
+	previewImg2 &&
+	previewTitle2 &&
+	previewDescription2
+) {
+	setRandomImage(previewImg, previewTitle, previewDescription);
+	setRandomImage(previewImg2, previewTitle2, previewDescription2);
 }
 
 function setRandomImage(imgElem, titleElem, descElem) {
-if (images.length === 0) {
-console.log("No images found.");
-return;
-}
-const randomIndex = Math.floor(Math.random() * images.length);
-const randomImage = images[randomIndex];
-images.splice(randomIndex, 1);
-imgElem.src = randomImage;
-const filename = randomImage.split("/").pop();
-const lastDotIndex = filename.lastIndexOf(".");
-const lastSlashIndex = filename.lastIndexOf("\\");
-const title = decodeURIComponent(filename.substring(lastSlashIndex + 1, lastDotIndex).replace(/\([^()]*\)/, '').trim());
-const description = /\(([^)]+)\)/.exec(filename)[1];
-titleElem.textContent = title;
-descElem.textContent = description;
+	const randomIndex = Math.floor(Math.random() * images.length);
+	const randomImage = images.splice(randomIndex, 1)[0];
+	const filename = randomImage.split("/").pop();
+	const lastDotIndex = filename.lastIndexOf(".");
+	const title = decodeURIComponent(filename.substring(0, lastDotIndex).replace(/\([^()]*\)/, "").trim());
+	const description = /\(([^)]+)\)/.exec(filename)?.[1] ?? "";
+
+	imgElem.src = randomImage;
+	imgElem.alt = title;
+	titleElem.textContent = title;
+	descElem.textContent = description;
 }

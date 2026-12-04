@@ -41,5 +41,5 @@ main .project .c-preview {
 	width: auto;
 }
 main .project img {
-	object-fit: fit;
+	object-fit: cover;
 }

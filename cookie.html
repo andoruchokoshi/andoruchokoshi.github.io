@@ -2,13 +2,16 @@
 <html lang="en">
 <head>
 	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	
 	<title>Cookie Policy | @andoruchokoshi</title>
     <meta name="description" content="Cookie Policy" />
 
 	<link rel="shortcut icon" href="/resources/favicon.ico" type="image/x-icon">
 	<link rel="icon" href="/resources/favicon.ico" type="image/x-icon">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&family=Source+Code+Pro&display=swap" rel="stylesheet">
 
 	<script src="/scripts/script.js" defer></script>
 	<script src="/scripts/themes.js" defer></script>
@@ -19,7 +22,7 @@
             document.documentElement.style.display = 'none';
             document.head.insertAdjacentHTML(
                 'beforeend',
-                '<link rel="stylesheet" href="styles/light.css" onload="document.documentElement.style.display=\'\'">'
+                '<link rel="stylesheet" href="/styles/light.css" onload="document.documentElement.style.display=\'\'">'
             );
         }
     </script>
@@ -29,15 +32,6 @@
     <link rel="stylesheet" href="/styles/style.css">
     <link rel="stylesheet" href="/styles/cookie.css">
 
-	<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-T8DFQ469Z7"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-T8DFQ469Z7');
-</script>
 </head>
 <body>
 	<header class="header">
@@ -62,7 +56,7 @@
 					</a>
 				</div>
 				<div class="dropdown">
-					<button class="dropbtn">
+					<button class="dropbtn" type="button" aria-label="Theme settings">
 						<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100">
 						<path d="M50,66.3c-8.7,0.1-16.4-7.1-16.4-16.3c0-9.2,7.6-16.4,16.5-16.4c8.8,0,16.4,7.3,16.4,16.4C66.4,59.2,58.8,66.5,50,66.3z
 							M25.7,53.2c1.8-0.1,3-1.4,3-3.1c0-1.7-1.2-3.1-2.9-3.2c-1.9-0.1-3.8-0.1-5.6,0c-1.7,0.1-3,1.5-2.9,3.2c0,1.7,1.3,3,3,3.1
@@ -82,22 +76,21 @@
 					</button>
 					<div class="dropdown-content">
 						<label class="switcher">
-							<input class="switcher__radio switcher__radio--light" type="checkbox" name="color-scheme" value="light" title="light
-							">
+							<input class="switcher__radio switcher__radio--light" type="radio" name="color-scheme" value="light" aria-label="Light theme">
 							<span class="switcher-icon">
-								<img src="/resources/status_light.svg">
+								<img src="/resources/status_light.svg" alt="" aria-hidden="true">
 							</span>
 						</label>
 						<label class="switcher">
-							<input class="switcher__radio switcher__radio--auto" type="checkbox" name="color-scheme" value="auto" title="auto">
+							<input class="switcher__radio switcher__radio--auto" type="radio" name="color-scheme" value="auto" aria-label="Use system theme" checked>
 							<span class="switcher-icon">
-								<img src="/resources/status_auto.svg">
+								<img src="/resources/status_auto.svg" alt="" aria-hidden="true">
 							</span>
 						</label>
 						<label class="switcher">
-							<input class="switcher__radio switcher__radio--dark" type="checkbox" name="color-scheme" value="dark" title="dark" checked>
+							<input class="switcher__radio switcher__radio--dark" type="radio" name="color-scheme" value="dark" aria-label="Dark theme">
 							<span class="switcher-icon">
-								<img src="/resources/status_dark.svg">
+								<img src="/resources/status_dark.svg" alt="" aria-hidden="true">
 							</span>
 						</label>
 					</div>
@@ -108,14 +101,13 @@
     <main>
         <div class="main_text">
             <h1>Cookie Policy</h1>
-            <p>Cookies are small data files that are stored on the user’s computer. Usually, they contain the information about whether the user visited the website, and if so, which pages he/she visited. For the information on how to enable or disable cookies by changing the settings on your browser, as well as other additional information about cookies, please visit <a href="https://www.allaboutcookies.org/" class="link" target="_blank">allaboutcookies.org</a>. For more information about interest-based advertising and how to opt out of cookies, please visit <a href="https://www.youronlinechoices.eu/" class="link" target="_blank">youronlinechoices.eu</a> (Please note that we are not affiliated with this third party website and are not responsible for the content on it).</p>
-            <p>Cookies are used by the Company to collect statistical data about the website use by Users, as well as to improve the website operation based on the data collected. Cookies do not contain the confidential information about Users’ websites and are not transferred to third parties.</p>
-            <p>We use cookies on the ground of our legitimate interest for the website technical functioning and, if you consent to it, to collect your browsing experience on our website for aggregated statistics, which purpose is to improve the communication and service we offer.</p>
-            <h2>Opt-out</h2>
-            <p>By visiting this website, you consent to the use of cookies. If you do not agree with the use of cookies described above or you want to opt out, you can change your browser settings and disable the use of cookies or select certain categories in the settings, delete the cookies stored on the device in the browser settings, or not use the site. To learn more about how to do this, visit the help pages of your browser.</p>
+            <p>Cookies are small data files stored by your browser. This site uses Google Analytics to collect website usage statistics only if you select “Accept” in the cookie banner. Google may process the resulting data under its <a href="https://policies.google.com/privacy" class="link" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.</p>
+            <p>Your choice is stored in a first-party cookie for up to one year. If you select “Reject”, Google Analytics is not loaded. You can change your choice by clearing this site’s cookies in your browser; the banner will then appear again.</p>
+            <h2>Your choice</h2>
+            <p>You can choose “Reject” in the banner to prevent analytics cookies from being used. You may also clear cookies in your browser settings to reset your choice.</p>
             <h3>Final provisions</h3>
             <p>You can make an inquiry about the way use cookies via this e-mail: <a href="mailto:andoruchokoshi@gmail.com" class="email">andoruchokoshi@gmail.com</a></p>
-            <p>This Cookie Policy may be amended or updated from time to time. The new Policy version comes into force from the moment of publishing on the website, unless otherwise provided by the new Policy version. By continuing to use the website, the User confirms his/her explicit consent with the changes and additions to the Policy.</p>
+            <p>This Cookie Policy may be updated from time to time. The current version will be published on this page.</p>
         </div>
     </main>
     <footer>
@@ -127,10 +119,11 @@
         </div>
     </footer>
 	<div class="cookie_notice">
-		<img src="/resources/cookie.svg">
-		<p>Here used&nbsp<a href="https://andoruchokoshi.github.io/cookie.html">cookies</a></p>
+		<img src="/resources/cookie.svg" alt="" aria-hidden="true">
+		<p>This site uses Google Analytics cookies for usage statistics. Read the <a href="/cookie.html">cookie policy</a>.</p>
 		<div class="cookie_notice_button">
-			<a class="cookie_btn" id="cookie_close" href="#close">Mhm, nevermind</a>
+			<button class="cookie_btn" id="cookie_accept" type="button">Accept</button>
+			<button class="cookie_reject" id="cookie_reject" type="button">Reject</button>
 		</div>
 	</div>
 </body>

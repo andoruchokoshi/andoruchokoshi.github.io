@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Source+Code+Pro:wght@200;300;400;500;600;700;800;900&display=swap');
-
 html {
 	scroll-behavior: smooth;
 }
@@ -435,6 +433,11 @@ footer .fbar-404 {
 	opacity: 0;
 	margin: 20px;
 }
+.dropdown-content input:focus-visible + .switcher-icon {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+	border-radius: 50%;
+}
 .dropdown-content .switcher .switcher-icon {
 	width: 35px;
 	height: 35px;
@@ -476,14 +479,17 @@ main .notice img {
 .cookie_notice {
 	position: fixed;
 	left: 50%;
-	margin-left: -169px;
+	transform: translateX(-50%);
 	bottom: 1em;
 	display: flex;
 	justify-content: center;
 	align-items: center;
 	padding: 1em;
+	max-width: calc(100vw - 2em);
+	box-sizing: border-box;
+	flex-wrap: wrap;
 	background-color: var(--wh-color);
-	border-radius: 4em;
+	border-radius: 2em;
 	font-family: Poppins;
 	font-weight: 600;
 	font-size: 0.8em;
@@ -503,12 +509,28 @@ main .notice img {
 }
 
 .cookie_notice_button {
+	display: flex;
+	align-items: center;
+	gap: 0.75em;
 	background-color: var(--dg-color);
 	border-radius: 2em;
 	padding: 1em;
 }
 
-.cookie_notice_button a {
+.cookie_notice_button button,
+.cookie_notice .cookie_reject {
+	border: 0;
+	font: inherit;
+	cursor: pointer;
+}
+
+.cookie_notice_button button {
 	color: var(--accent-color);
-	text-decoration: none;
+	background: none;
+}
+
+.cookie_notice .cookie_reject {
+	color: var(--dg-color);
+	background: none;
+	text-decoration: underline;
 }

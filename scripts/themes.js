@@ -8,7 +8,9 @@ function setupSwitcher() {
 
     if (savedScheme !== null) {
         const currentRadio = document.querySelector(`.switcher__radio[value=${savedScheme}]`);
-        currentRadio.checked = true;
+        if (currentRadio) {
+            currentRadio.checked = true;
+        }
     }
 
     [...switcherRadios].forEach((radio) => {
@@ -67,7 +69,8 @@ function getSystemScheme() {
 }
 
 function getSavedScheme() {
-    return localStorage.getItem('color-scheme');
+    const savedScheme = localStorage.getItem('color-scheme');
+    return ['light', 'dark', 'auto'].includes(savedScheme) ? savedScheme : null;
 }
 
 function saveScheme(scheme) {
