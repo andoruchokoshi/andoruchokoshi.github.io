@@ -53,10 +53,7 @@ if (savedConsent === 'accepted') {
     hideCookieNotice();
 }
 
-document.getElementById('cookie_accept')?.addEventListener('click', () => {
+document.getElementById('cookie_accept')?.addEventListener('click', (event) => {
+    event.preventDefault();
     saveConsent('accepted');
-});
-
-document.getElementById('cookie_reject')?.addEventListener('click', () => {
-    saveConsent('rejected');
 });
